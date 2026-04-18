@@ -43,6 +43,8 @@ class EnglishAgent:
         self.session_logger = SessionLogger(config.logs_folder)
         self.current_session: QuizSession | None = None
         self._in_session = False
+        # [CHANGE 1] Store persistent direction setting (default to mix)
+        self._saved_direction: str = "mix"
     
     def print_welcome(self) -> None:
         """Print welcome message."""
@@ -101,6 +103,10 @@ class EnglishAgent:
             print("⚠️  Session already in progress. Use 'завершить' to end it first.")
             return
         
+        # [CHANGE 2] Use saved direction if no explicit direction provided
+        if direction == "mix":
+            direction = self._saved_direction  # type: ignore[assignment]
+        
         self.current_session = QuizSession(
             vocab_manager=self.vocab_manager,
             llm_client=self.llm_client,
@@ -142,9 +148,26 @@ class EnglishAgent:
             "direction": use_direction,
         }
         
-        direction_label = "EN→RU" if use_direction == "en_to_ru" else "RU→EN"
+        # [CHANGE 3] Fix mode display to accurately reflect active direction
+        direction_label = self._get_direction_label(use_direction)
         print(f"\n[Mode: {direction_label}]")
         print(f"Word: {prompt_text}")
+    
+    def _get_direction_label(self, direction: str) -> str:
+        """Get human-readable label for direction.
+        
+        Args:
+            direction: Direction string (en_to_ru, ru_to_en, mix).
+            
+        Returns:
+            Human-readable label (EN→RU, RU→EN, MIXED).
+        """
+        if direction == "en_to_ru":
+            return "EN→RU"
+        elif direction == "ru_to_en":
+            return "RU→EN"
+        else:
+            return "MIXED"
     
     def cmd_answer(self, user_answer: str) -> None:
         """Process user's answer.
@@ -207,7 +230,8 @@ class EnglishAgent:
         self._current_quiz_context = None
         
         # Prompt for next action
-        print("\nType 'далее' for next word, or 'завершить' to end session.")
+        # [CHANGE 4] Update hint to mention Enter for next word
+        print("\n(Press Enter for next word, or type a command)")
     
     def cmd_end_session(self) -> None:
         """End the current session."""
@@ -298,6 +322,9 @@ class EnglishAgent:
             print("Use: en, ru, or микс")
             return
         
+        # [CHANGE 5] Save direction persistently for future sessions
+        self._saved_direction = direction
+        
         # If in session, update it
         if self.current_session:
             self.current_session.direction = direction  # type: ignore[assignment]
@@ -319,8 +346,16 @@ class EnglishAgent:
                         self.process_command(user_input.lower())
                     else:
                         self.cmd_answer(user_input)
+                elif self._in_session:
+                    # [CHANGE 6] In session but no active question - empty input = next word
+                    user_input = input("\n> ").strip()
+                    if user_input == "":
+                        # Empty input treated as "далее" command
+                        self.cmd_next()
+                    else:
+                        self.process_command(user_input.lower())
                 else:
-                    # Waiting for command
+                    # Waiting for command (not in session)
                     user_input = input("\n> ").strip()
                     self.process_command(user_input.lower())
                     
@@ -351,13 +386,19 @@ class EnglishAgent:
             sys.exit(0)
         
         elif cmd in ["начать", "start"]:
-            direction = "mix"
+            # [CHANGE 7] Use saved direction by default, allow override via argument
+            direction = self._saved_direction  # Default to saved direction
             if arg:
-                self.cmd_set_direction(arg)
-                if arg.lower() == "en":
+                # Map argument to direction and update saved direction
+                arg_lower = arg.lower()
+                if arg_lower == "en":
                     direction = "en_to_ru"
-                elif arg.lower() == "ru":
+                elif arg_lower == "ru":
                     direction = "ru_to_en"
+                elif arg_lower in ["микс", "mix"]:
+                    direction = "mix"
+                # Update saved direction for future sessions
+                self._saved_direction = direction
             self.cmd_start(direction)
         
         elif cmd in ["далее", "next", "дальше"]:
