@@ -1,0 +1,722 @@
+oxygen - кислород
+charge - заряд
+fit - соответствовать / подходить
+north - север
+consonant - согласны
+motion - движение
+shout - кричать
+equal - равный
+settle - селиться
+afraid - испуганный
+explain - объяснять
+those - те
+against - против
+during - в течение
+bottom - низ
+especially - особенно
+favour - одолжение
+decimal - десятичный
+particular - конкретный
+separate - разделять
+mount - взбираться / монтировать
+shine - сиять
+pose - поза
+slave - раб
+stream - поток / течь
+prove - доказывать
+least - наименее
+dry - сухой
+coast - берег
+current - текущий
+perhaps - возможно
+west - запад
+yard - двор
+lead - вести / руководить
+climb - подъем / взбираться
+verb - глагол
+either - или
+consider - рассматривать
+carry - нести
+plural - множественное число
+tire - утомлять
+bat - летучая мышь / бита
+touch - трогать / прикосновение
+loud - громко
+unit - единица
+bit - немного / часть
+century - век / столетие
+among - среди
+vary - меняться / варьировать
+slip - скользить
+distant - отдаленный
+sight - вид
+numeral - числительное
+stick - придерживаться / приклеивать
+tube - трубка / метро
+stead - место
+division - деление
+rather - скорее
+soil - почва
+thick - толстый
+axis - ось
+ascending - по возрастанию
+syllable - слог
+turn - поворачивать
+silent - тихий
+stay - оставаться
+behind - позади
+sudden - внезапный
+there - там
+bring - приносить
+multiply - умножать
+seem - казаться
+allow - позволять
+might - может быть / мощь
+produce - производить
+pull - тянуть
+track - след
+straight - прямо
+broad - широкий
+own - свой / владеть
+spell - читать по буквам
+invent - изобретать
+occur - происходить
+liquid - жидкость
+station - станция
+segment - часть
+sail - паруса
+imagine - представлять
+guess - предположение / угадывать
+above - выше
+violence - жестокость
+arm - рука
+discuss - обсуждать
+noise - шум
+lift - поднимать
+forward - вперед
+speech - речь
+substance - вещество
+noun - существительное
+mark - отметка
+enough - достаточно
+stood - стоял
+arrange - организовывать
+whether - будь то / ли
+even - даже
+govern - управлять
+wire - проволока
+held - держал
+protect - защищать
+tiny - крошечный
+measure - мера / измерять
+operate - управлять
+rub - тереть
+locate - размещать
+gentle - нежный
+law - закон
+certain - определенный
+rest - остальное / отдыхать
+cover - накрывать / обложка
+capital - столица
+wonder - чудо / удивляться
+cross - пересекать / крест
+depend - зависеть
+include - включать в себя
+root - корень
+treat - угощение
+both - оба
+scale - шкала
+proper - правильный
+populate - населять
+instant - мгновенный
+bright - яркий
+contain - содержать
+require - требоваться
+gone - ушедший
+arrive - прибывать
+exercise - упражнение
+fear - страх / бояться
+insect - насекомое
+pick - выбирать
+colony - колония
+flow - поток / течь
+thin - тонкий
+steel - сталь
+fill - наполнять
+spread - распространение
+similar - похожий
+lake - озеро
+glad - рад
+deal - сделка
+quotient - частное
+shore - побережье
+agree - соглашаться
+excite - возбуждать
+complete - полный / завершенный
+blow - удар / дуть
+rope - веревка
+case - случай
+develop - развивать
+meant - значил
+suggest - предлагать
+decide - решать
+rise - подниматься
+pair - пара
+once - однажды
+wish - желать
+exact - точный
+band - группа
+kept - сохранил
+divide - разделять
+state - состояние, государство
+warehouse - склад
+probable - вероятный
+stutter - заикаться
+quarter - четверть
+opposite - противоположный
+thus - таким образом
+equate - приравнивать
+cotton - хлопок
+plain - простой
+hurry - торопиться / спешка
+except - кроме / исключая
+able - в состоянии / способный
+bell - колокол
+issue - проблема
+several - несколько
+edge - край
+facilities - удобства
+fair - ярмарка / честный
+happen - случаться
+course - курс / блюдо
+notice - уведомление / замечать
+reasoning - размышления
+assessment - оценка
+term - срок
+opportunities - возможности
+necessary - необходимый
+put - ставить
+property - собственность
+evidence - доказательства
+determine - определять
+sentence - предложение
+nature - природа
+rail - рельс
+vowel - гласный
+condition - состояние
+though - хоть
+data augmentation - аугментация данных
+embedded - встроенный
+regression - регрессия
+tenants - жильцы
+convolutional network - сверточная сеть
+shell - ракушка
+heavy - тяжелый
+outliers - выбросы
+sense - смысл / чувство
+serve - обслуживать
+ontology - онтология
+loss - потеря
+differ - отличаться
+steam - пар
+provide - предоставлять
+perceptron - перцептрон
+embedding - векторное представление
+decision tree - дерево решений
+supervised learning - обучение с учителем
+lay - лежать
+optimizer - оптимизатор
+cause - причина
+claim - требовать
+indicate - указывать
+beyond - за пределами
+knowledge graph - граф знаний
+metric - метрика
+beat - бить / ритм
+surface - поверхность
+soft - мягкий
+acceptance - принятие
+applicants - абитуриенты
+am - до полудня
+receive - получать
+crop - обрезать / урожай
+valley - долина
+character - персонаж / характер
+normalization - нормализация
+observe - наблюдать
+brought - привел
+raise - поднимать / повышать
+jugger - афферист
+keep - держать, продолжать
+force - сила / заставлять
+throw - бросать
+represent - представлять
+industry - индустрия
+leadership - лидерство
+shall - должен
+difficult - сложный
+through - через
+skin - кожа
+reason - причина
+gradient descent - градиентный спуск
+east - восток
+stretch - растягивать
+far - далеко
+semantic analysis - семантический анализ
+reinforcement learning - обучение с подкреплением
+diseases - болезни
+compare - сравнивать
+features - признаки
+speech synthesis - синтез речи
+regularization - регуляризация
+towards - по направлению к
+appear - появляться
+tensor - тензор
+lemmatization - лемматизация
+generalization - обобщение
+supply - поставка / снабжать
+overfitting - переобучение
+schedule - расписание
+spreading - распространение
+turnt - поворот
+cell - клетка / мобильный
+direct - непосредственный
+dropout - исключение
+effect - следствие
+anomalies - аномалии
+fraction - доля
+acid - кислота
+clustering - кластеризация
+batch processing - пакетная обработка
+chord - аккорд
+prepare - подготавливать
+backpropagation - обратное распространение
+recurrent network - рекуррентная сеть
+speech recognition - распознавание речи
+crease - складка / мять
+unsupervised learning - обучение без учителя
+validation - валидация
+slim - стройный
+yogurt - йогурт
+acquaintance - знакомый
+vaccum cleaner - пылесос
+anorak - куртка с капюшоном
+century - век
+borrow - брать в долг
+handbag - сумка женская
+baked - печеный
+depth - глубина
+oven - духовка
+nose - нос
+switch - выключатель
+mutton - баранина
+habit - привычка
+pear - груша
+caviar - икра
+baggage - багаж
+censorship - цензура
+berries - ягоды
+although - несмотря на то
+bake - выпекать
+nut - орех
+shop assistant - продавец
+watermelon - арбуз
+even - даже
+narrow - узкий
+escape - побег
+boring - скучный
+lay - класть
+carry - нести
+argue - спорить
+flu - грипп
+quiet - спокойный
+honest - честный
+waitress - официантка
+distress - страдание
+tights - колготки
+negotiation - переговоры
+apricat - абрикос
+skinny - худой
+eyelaghes - ресницы
+nasty - отвратительный
+divorced - разведенные
+especially - особенно
+eyebrow - бровь
+squirrel - белка
+edges - края
+windowsill - подоконник
+ability - способность
+canned - консервированный
+the day before yesterday - позавчера
+strange - странный
+vacation - отпуск
+raspberry - малина
+behavior - поведение
+furniture - мебель
+appearance - внешность
+measure - мера
+taste - пробовать
+require - требовать
+express - выражать
+discount - скидка
+decide - решать
+aim - цель
+far - далеко
+fever - жар
+granddaughter - внучка
+RPM(revolutions per minute )- оборотов в минуту
+alias - псевдоним
+painting - живопись
+spice - специя
+pharmacy - аптека
+probably - вероятно
+newspaper - газета
+balcony - балкон
+lean - постный
+skirt - юбка
+latency - задержка
+anxious - тревожный
+pale - бледный
+flour - мука
+worry - волноваться
+grapefruit - грейпфрут
+lifeguard - спасатель
+exercise - упражнение
+cowardly - трусливый
+shout - кричать
+stockings - чулки
+lead - вести
+steal - воровать
+careful - осторожный
+capital - столица
+sink - тонуть
+avoid - избегать
+tasteless - безвкусный
+imagine - воображать
+destroy - разрушать
+tasty - вкусный
+ancient - древний
+pork - свинина
+hard-working - трудолюбивый
+rude - грубый
+married - женат/замужем
+generous - щедрый
+musician - музыкант
+miracle - чудо
+receice gifts - получать подарки
+recently - недавно
+sidewalk - Тротуар
+sick - больной
+smell - пахнуть
+jug - кувшин
+adjective - прилагательное
+cheek - щека
+noisy - шумный
+enough - достаточно
+knee - колено
+decision - решение
+plum - слива
+noun - существительное
+socket - розетка
+adapt - приспосабливаться
+stay - оставаться
+bun - булочка
+increase - увеличить
+trip - поездка
+adverb - наречие
+plate - тарелка
+envelope - конверт
+claim - заявлять
+confident - уверенный
+intend - намереваться
+among - среди
+forgive - прощать
+blouse - блузка
+punish - наказывать
+living room - гостинная
+factory - предприятие
+dishes - посуда
+exactly - именно
+tangerine - мандарин
+compare - сравнивать
+pea - горох
+dizziness - головокружение
+provide - обеспечивать
+ham - ветчина
+retire - уходить в отставку
+waiter - официант
+grandson - внук
+beet - свекла
+table - столь
+fog - туман
+solve - решать
+chest - комод, грудь
+reason - причина
+oatmeal - овсянка
+early - рано
+jealous - ревнивый
+place of birth - место рождения
+mustache - усы
+offer - предлагать
+yard - двор
+yet - еще
+cruel - жестокий
+guess - угадывать
+charming - очаровательный
+colleague - коллега
+awful - ужасный
+lid - крышка
+delicious - вкусный
+treaten - угрожать
+lonely - одинокий
+agreement - договор
+bracelet - браслет
+approve - одобрять
+accuse - обвинять
+guinea pig - морская свинка
+nephew - племянник
+advise - совет
+crossroads - перекресток
+owe - быть должным
+chief - начальник
+allergy - аллергия
+wardrobe - шкаф
+nurse - медсестра
+similar - похожий
+bring - приносить
+salad - салат
+pot - кастрюля
+ambitious - амбициозный
+hood - капюшон
+maiden name - девичья фамилия
+competitor - конкурент
+salty - соленый
+during - во время
+currant - смородина
+advertising - реклама
+cheerful - веселый
+fig - инжир
+purse - кошелек
+suitcase - чемодан
+pajamas - пижама
+boiled - вареный
+properties - свойства
+polite - вежливый
+exchange - обменивать
+cardigan - кардиган
+allow - позволять
+surgeon - хирург
+bitter - горький
+shave - брить
+pride - гордость
+decrease - уменьшать
+thirsty - жажда
+fit - подходить
+sculpture - скульптура
+greedy - жадный
+lend - давать взаймы
+seldom - редко
+comfortable - удобный
+around - вокруг
+choose - выбирать
+lawyer - юрист
+deny - отрицать
+cornflakes - хлопья кукурузные
+include - включать
+skin - кожа
+cream - сливки
+opportunity - возможность
+sour cream - сметана
+expect - ожидать
+cough - кашель
+near - около
+certainly - конечно
+complain - жаловаться
+release - выпускать
+against - против
+divide - разделять
+spoon - ложка
+effort - усилие
+church - церковь
+forehead - лоб
+curd - творог
+overcome - преодолеть
+chemistry - химия
+already - уже
+tie - галстук
+pull - тянуть
+envy - зависть
+annoying - раздражающий
+porridge - каша
+nosy - любопытный
+forget - забывать
+ceiling - потолок
+shelf - полка
+necklace - ожерелье
+influence - влияние
+hallway - коридор
+marital status - семейное положение
+rotten - гнилой
+brave - смелый
+chin - подбородок
+accountant - бухгалтер
+prom - выпускной вечер
+niece - племянница
+stooped - сутулый
+fear - страх
+amniversary - годовщина
+tanned - загорелый
+sweep - подметать
+pan - сковорода
+notice - замечать
+in front of - перед
+worse - хуже
+former - бывший
+elbow - локоть
+easter - пасха
+heavy - тяжелый
+excuse - извинять
+curtains - шторы
+blueberry - черника
+cabbage - капуста
+satisfaction - удовлетворения
+introduce - знакомить
+mood - настроение
+explain - объяснять
+rope - веревка
+receive - получать
+choice - выбор
+stove - плита
+delay - задержка
+improve - улучшить
+talented - талантливый
+quantity - количество
+scarf - шарф
+pair - пара
+attractive - привлекательный
+the day after tomorrow - послезавтра
+possible - возможный
+purchase - покупка
+sausage - колбаса, сосиска
+wide - широкий
+lake - озеро
+permission - разрешение
+chandelier - люстра
+perhaps - возможно
+relationship - отношения
+flight attendant - бортпроводник
+volume - объем
+let - позволять
+cloak - плащ
+difficult - трудный
+exercise book - тетрадь
+eggplant - баклажан
+noodles - лапша
+pleasure - удовольствие
+remind - напоминать
+pharmacist - фармацевт
+wristwatch - наручные часы
+verb - глагол
+blow - дуть
+bartender - бармен
+clumsy - неуклюжий
+tonight - вечером сегодня
+cutlet - котлета
+kettle - чайник
+responses - ответы
+Competitive - конкурентный
+Guidelines - рекомендации
+business-relevant - значимый для бизнеса
+have to - должен(придется)
+eclipse - затмение
+permitted - разрешено
+Monitors - контролирует
+delays - задержки
+Acknowledgment - подтверждение
+state - состояние
+discussions - обсуждения
+handling - обработка
+timeline - график
+raised - выдвинутые
+empathetic - эмпатичный
+Handler - обработчик
+reasoning - рассуждение
+Implementation - реализация
+detection - обнаружение
+Contextual - контекстуальный
+Identified - выявленный
+implements - реализует
+polling - голосование
+processing - обработка
+Maintains - поддерживает
+traits - черты
+evaluation - оценка
+sentiment - сентимент
+Respond - отвечай
+Core - основной
+Context-aware - контекстно-ориентированный
+pre-defined - предопределённый
+response - ответ
+physician - терапевт
+maintenance - поддержание
+Scout -разведчик
+Personality - личность
+Calculates - вычисляет
+appropriate - подходящий
+suspended - приостановлен
+concern - забота
+compute - вычисления
+flow - поток
+Interaction - взаимодействие
+include - включать
+extraction - извлечение
+conversation - разговор
+Stores - сохраняет
+integration - интеграция
+provide - предоставь
+consistency - согласованность
+follow-up - последующий
+concise - краткий
+features - особенности
+awareness - осведомлённость
+comma-separated - разделённый запятыми
+similarity - сходство
+Extract - извлеки
+malware - вредоносное ПО
+covered - охваченный
+brief - краткий
+tracking - отслеживание
+fetching pages - загрузка страниц
+Maverick - бунтарь
+Keep - сохраняй
+relevance - релевантность
+Enterprise - Предприятие
+warranty - гарантия
+tangible - ощутимый
+orchestrate - координировать
+guardrails - защитные механизмы
+undue - неоправданный риск
+inference - логический вывод
+substrate - основа
+scope - рамки
+overrotate - слишком сфокусированный
+throughput - пропускная способность
+host - ведующий
+brief - кратный
+projections - прогнозы
+advantage - преимущество
+harness - обусдать
+evaluate - оценивать
+scale - масштаб
+trace - отслеживать
+trails - следы
+adopters - последователи
+overanalyze - переоценивать
+reproducible - воспроизводимый
+extrapolate - экстраполировали
+discovery - обнаружение
+modernize - модернизировать
+rack - стойка
+ingestion - поглощение
+deploy - развертка
+density - плотность
