@@ -1,0 +1,36 @@
+# Sample vocabulary file for testing
+# Format: english_word - russian_translation
+
+# Basic nature words
+lake - озеро
+river - река
+forest - лес
+mountain - гора
+sky - небо
+
+# Common verbs
+to run - бежать
+to walk - гулять
+to speak - говорить
+to listen - слушать
+to understand - понимать
+
+# Everyday objects
+table - стол
+chair - стул
+window - окно
+door - дверь
+book - книга
+
+# People
+teacher - учитель
+student - студент
+friend - друг
+family - семья
+
+# Time-related
+today - сегодня
+tomorrow - завтра
+yesterday - вчера
+morning - утро
+evening - вечер
